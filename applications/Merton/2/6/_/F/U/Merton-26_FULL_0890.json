@@ -8,12 +8,12 @@
   "decision_conditions": null,
   "uprn": "48022534",
   "decision_date": null,
-  "centroid_easting": 526572,
+  "centroid_easting": null,
   "lapsed_date": null,
   "valid_date": "12/08/2026",
   "centroid": {
-    "lat": 51.394048,
-    "lon": -0.18212
+    "lat": 49.766807,
+    "lon": -7.55716
   },
   "pp_id": "14906018",
   "subdivision_of_building": null,
@@ -32,14 +32,13 @@
   "ward": "Ravensbury",
   "decision": null,
   "postcode": "SM4 6DY",
-  "centroid_northing": 167680,
+  "centroid_northing": null,
   "appeal_status": null,
   "site_number": "67",
   "last_date_consultation_comments": "17/09/2026",
   "polygon": {
     "geometries": [
       {
-        "type": "Polygon",
         "coordinates": [
           [
             [
@@ -71,7 +70,8 @@
               167691.750073357
             ]
           ]
-        ]
+        ],
+        "type": "Polygon"
       }
     ],
     "crs": {
@@ -94,7 +94,7 @@
     "no_proposed_car": 3
   },
   "lpa_name": "Merton",
-  "last_updated_by": "Planning Portal ingest",
+  "last_updated_by": "Portal",
   "application_details": {
     "grey_water_reuse": false,
     "total_gia_existing": 111,
@@ -120,12 +120,12 @@
     },
     "ownership_status": "Private",
     "projected_cost_of_works": "Up to £2m",
-    "site_area": 0.0575,
+    "site_area": 575,
     "phasing_details": [
       {
-        "intended_completion_date": "08/2027",
         "phase_detail": "Entire development",
-        "intended_commencement_date": "08/2026"
+        "intended_commencement_date": "08/2026",
+        "intended_completion_date": "08/2027"
       }
     ],
     "total_gia_lost": 29,
@@ -145,26 +145,98 @@
     "building_details": [
       {
         "no_storeys": 3,
-        "building_ref": "New build 1",
-        "max_height": 8.6
+        "max_height": 8.6,
+        "building_ref": "New build 1"
       },
       {
         "no_storeys": 3,
-        "building_ref": "New Build 2",
-        "max_height": 8.6
+        "max_height": 8.6,
+        "building_ref": "New Build 2"
       },
       {
         "no_storeys": 3,
-        "building_ref": "Existing Building",
-        "max_height": 8.6
+        "max_height": 8.6,
+        "building_ref": "Existing Building"
       }
     ],
     "existing_proposed_floorspace_details": [
       {
-        "gia_gained": 222,
-        "use_class": "C3",
-        "gia_existing": 111,
-        "gia_lost": 29
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A2",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A3",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B1a",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B1b",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B1c",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B2",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B8",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "C1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "C2",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "D1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "D2",
+        "gia_lost": null
       }
     ],
     "non_residential_details": {
@@ -212,21 +284,21 @@
       "total_no_proposed_residential_units_intermediate": 0,
       "residential_units": [
         {
+          "no_habitable_rooms": 5,
           "provider": "Private",
           "change_type": "Gain",
-          "tenure": "Market for sale",
-          "unit_type": "Terraced Home",
-          "no_habitable_rooms": 5,
           "no_bedrooms": 3,
+          "unit_type": "Terraced Home",
+          "tenure": "Market for sale",
           "gia": 104
         },
         {
+          "no_habitable_rooms": 5,
           "provider": "Private",
           "change_type": "Gain",
-          "tenure": "Market for sale",
-          "unit_type": "Terraced Home",
-          "no_habitable_rooms": 5,
           "no_bedrooms": 3,
+          "unit_type": "Terraced Home",
+          "tenure": "Market for sale",
           "gia": 104
         }
       ],
@@ -255,7 +327,29 @@
       "total_no_existing_residential_units": 0
     },
     "total_gia_gained": 222,
-    "scheme_phasing": true
+    "scheme_phasing": true,
+    "constraints_details": [
+      {
+        "result": "Ravensbury",
+        "constraints_layer_description": "Wards"
+      },
+      {
+        "result": "10/P2995",
+        "constraints_layer_description": "Applications"
+      },
+      {
+        "result": "08/P2680",
+        "constraints_layer_description": "Applications"
+      },
+      {
+        "result": "24/P1388",
+        "constraints_layer_description": "Applications"
+      },
+      {
+        "result": "67 The Drive, Morden, Surrey, Merton, SM4 6DY",
+        "constraints_layer_description": "Locations"
+      }
+    ]
   },
   "borough": "Merton",
   "appeal_decision": null,
@@ -299,5 +393,5 @@
   "description": "DEMOLITION OF THE EXISTING REAR ADDITION TO THE DWELLINGHOUSE AND THE ERECTION OF REAR EXTENSIONS TO THE EXISTING DWELLINGHOUSE, TOGETHER WITH THE ERECTION OF 2NO. NEW-BUILD DWELLINGS, NEW DROPPED KERBS AND ASSOCIATED VEHICULAR ACCESS.",
   "id": "Merton-26_FULL_0890",
   "epc_number": null,
-  "last_updated": "2026-09-03T01:13:00.846Z"
+  "last_updated": "2026-12-02T11:14:54.076Z"
 }

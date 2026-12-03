@@ -2,10 +2,10 @@
   "lpa_app_no": "23/P2512",
   "uprn": "48025111",
   "lapsed_date": "08/11/2023",
-  "centroid_northing": 170096,
+  "centroid_northing": null,
   "site_number": "7",
   "date_building_work_started_under_previous_permission": null,
-  "bo_system": "Northgate M3",
+  "bo_system": "Portal",
   "site_name": null,
   "appeal_decision_date": null,
   "valid_date": "13/09/2023",
@@ -22,7 +22,7 @@
           51.41632
         ],
         [
-          -0.21418,
+          -0.214181,
           51.416302
         ],
         [
@@ -61,30 +61,102 @@
     ],
     "type": "Polygon"
   },
-  "last_updated_by": "Northgate M3",
+  "last_updated_by": "Portal",
   "appeal_start_date": null,
   "reference_no_of_permission_being_relied_on": null,
   "application_type": "All Other",
-  "decision_process": null,
+  "decision_process": "Delegated",
   "application_details": {
     "affordable_housing_fast_track": false,
     "phasing_details": [
       {
         "phase_detail": "One phase only",
-        "intended_completion_date": "12/2024",
-        "intended_commencement_date": "03/2024"
+        "intended_commencement_date": "03/2024",
+        "intended_completion_date": "12/2024"
       }
     ],
     "total_gia_gained": 198.2,
-    "site_area": 0.0251,
+    "site_area": 0.02,
     "total_gia_lost": 0,
     "total_gia_existing": 766.2,
     "existing_proposed_floorspace_details": [
       {
-        "gia_existing": 766.2,
-        "use_class": "C3",
-        "gia_gained": 198.2,
-        "gia_lost": 0
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A2",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "A3",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B1a",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B1b",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B1c",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B2",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "B8",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "C1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "C2",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "D1",
+        "gia_lost": null
+      },
+      {
+        "gia_existing": null,
+        "gia_gained": null,
+        "use_class": "D2",
+        "gia_lost": null
       }
     ],
     "projected_cost_of_works": "Up to £2m",
@@ -147,7 +219,6 @@
       "total_no_proposed_residential_units_london_shared_ownership": 0,
       "residential_units": [
         {
-          "unit_no": "Gain-1",
           "change_type": "Gain",
           "unit_type": "Communal Space",
           "gia": 28.2
@@ -155,42 +226,38 @@
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-2",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 37.6,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 37.6
         },
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-3",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 38.6,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 38.6
         },
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-4",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 39.3,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 39.3
         },
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-5",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 39.4,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 39.4
         }
       ],
       "total_no_existing_residential_units_market_for_rent": 0,
@@ -215,25 +282,53 @@
       "ghg_reduction_over_building_regulations": false
     },
     "internal_resi_water_usage": 105,
-    "ownership_status": "Private"
+    "ownership_status": "Private",
+    "non_permanent_dwellings_details": [
+      {
+        "type": "Traveller pitches/plots"
+      },
+      {
+        "type": "Houseboat moorings"
+      },
+      {
+        "type": "Non-permanent dwellings"
+      }
+    ],
+    "other_residential_accommodation_details": {
+      "site_area": 0.02,
+      "other_resi_accommodation_unit_details": [
+        {
+          "unit_type": "Hostel Room"
+        },
+        {
+          "unit_type": "Hotel Room"
+        },
+        {
+          "unit_type": "Apart-Hotel Room"
+        },
+        {
+          "unit_type": "Secure Residential Room"
+        }
+      ]
+    }
   },
   "appeal_decision": null,
-  "postcode": null,
+  "postcode": "",
   "development_type": "Minor dwellings",
   "title_number": null,
-  "centroid_easting": 524272,
+  "centroid_easting": null,
   "actual_commencement_date": null,
-  "description": "APPLICATION FOR ADDITIONAL FLOOR TO THE TOP OF THE EXISTING BUILDING TO FACILITATE THE CREATION OF 4 X SELF-CONTAINED FLATS (4 X 1 BED).",
+  "description": "APPLICATION FOR ADDITIONAL FLOOR TO THE TOP OF THE EXISTING BUILDING TO FACILITATE THE CREATION OF 4 X SELF-CONTAINED FLATS (4 X 1 BED). ",
   "decision": "Refused",
   "actual_completion_date": null,
   "borough": "Merton",
   "epc_number": null,
   "subdivision_of_building": "New floor on top of the existing building. ",
   "centroid": {
-    "lon": -0.214316,
-    "lat": 51.416269
+    "lon": -7.55716,
+    "lat": 49.766807
   },
-  "url_planning_app": "http://planning.merton.gov.uk/Northgate/PlanningExplorer/DisplayAppDetails.aspx?AppNo=23/P2512",
+  "url_planning_app": "https://rspandlp.merton.gov.uk//planning/index.html?fa=getApplication&id=260410",
   "pp_id": "PP-12449234",
   "id": "Merton-23_P2512",
   "application_type_full": "Full planning permission",
@@ -257,9 +352,9 @@
     "no_proposed_cycle": 14,
     "net_cycle": 4
   },
-  "last_updated": "2025-03-19T02:48:18.462+00:00",
+  "last_updated": "2026-12-02T11:15:10.021Z",
   "appeal_status": null,
-  "street_name": "Elm Grove",
+  "street_name": "ELM GROVE",
   "ward": "Hillside",
   "polygon": {
     "type": "geometrycollection",
@@ -268,48 +363,48 @@
         "coordinates": [
           [
             [
-              524277.5100100153,
-              170108.63032707595
+              524277.51,
+              170108.63
             ],
             [
-              524283.5800100186,
-              170101.86032707297
+              524283.58,
+              170101.86
             ],
             [
-              524281.34001001733,
-              170099.8603270729
+              524281.33,
+              170099.86
             ],
             [
-              524282.9300100182,
-              170098.08032707247
+              524282.93,
+              170098.08
             ],
             [
-              524271.8400100118,
-              170088.01032707095
+              524271.84,
+              170088
             ],
             [
-              524264.1200100076,
-              170096.62032707257
+              524264.12,
+              170096.62
             ],
             [
-              524264.94001000805,
-              170097.3503270729
+              524264.94,
+              170097.35
             ],
             [
-              524263.070010007,
-              170099.44032707385
+              524263.06,
+              170099.44
             ],
             [
-              524271.1100100116,
-              170106.6503270755
+              524271.1,
+              170106.65
             ],
             [
-              524272.98001001263,
-              170104.5703270748
+              524272.97,
+              170104.57
             ],
             [
-              524277.5100100153,
-              170108.63032707595
+              524277.51,
+              170108.63
             ]
           ]
         ],

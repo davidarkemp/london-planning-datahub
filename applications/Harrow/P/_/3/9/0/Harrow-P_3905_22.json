@@ -13,7 +13,7 @@
   "application_type_full": "Full planning permission",
   "uprn": "100021249383",
   "borough": "Harrow",
-  "street_name": "Whitchurch Lane",
+  "street_name": "WHITCHURCH LANE",
   "locality": "Edgware",
   "ward": "Canons",
   "actual_commencement_date": "25/05/2025",
@@ -75,15 +75,21 @@
           51.607221
         ]
       ]
-    ]
+    ],
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "EPSG:27700"
+      }
+    }
   },
-  "decision_target_date": "23/06/2023",
+  "decision_target_date": "02/02/2023",
   "subdivision_of_building": null,
   "last_date_consultation_comments": "09/01/2023",
   "development_type": "Minor dwellings",
   "title_number": [],
   "appeal_status": null,
-  "last_updated": "2026-08-03T07:41:25.929Z",
+  "last_updated": "2026-12-02T10:36:09.530Z",
   "last_updated_by": "Portal",
   "site_name": null,
   "id": "Harrow-P_3905_22",
@@ -91,26 +97,32 @@
   "cil_liability": false,
   "centroid_northing": 191171,
   "appeal_start_date": null,
-  "postcode": "HA8 6QX",
-  "url_planning_app": "http://site.com?appref=P/3905/22-or-1228823 ",
+  "postcode": "",
+  "url_planning_app": "https://planningsearch.harrow.gov.uk//planning/index.html?fa=getApplication&id=209901",
   "date_building_work_completed_under_previous_permission": null,
   "secondary_street_name": null,
   "site_number": "316",
   "reference_no_of_permission_being_relied_on": null,
-  "description": "Conversion of dwelling into three flats (1 X 3 bed, 1 X 2 bed and 1 x 1 bed); single storey rear extension; rear dormer; external alterations",
-  "valid_date": "08/12/2022",
+  "description": "Conversion of dwelling into three flats (1 X 3 bed, 2 X 2 bed and 1 x 1 bed); single storey rear extension; rear dormer; external alterations ",
+  "valid_date": "19/12/2022",
   "polygon": {
     "geometries": [
       {
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:27700"
+          }
+        },
         "coordinates": [
           [
             [
               517939.4,
-              191191.95
+              191191.949999999
             ],
             [
               517942,
-              191192.2
+              191192.199999999
             ],
             [
               517950.9,
@@ -118,7 +130,7 @@
             ],
             [
               517951.67,
-              191185.53
+              191185.529999999
             ],
             [
               517955.25,
@@ -126,7 +138,7 @@
             ],
             [
               517943.1,
-              191148.55
+              191148.550000001
             ],
             [
               517941.05,
@@ -138,14 +150,14 @@
             ],
             [
               517939.4,
-              191191.95
+              191191.949999999
             ]
           ]
         ],
         "type": "Polygon"
       }
     ],
-    "type": "GeometryCollection"
+    "type": "geometrycollection"
   },
   "pp_id": "11672088",
   "application_details": {
@@ -161,7 +173,7 @@
     },
     "affordable_housing_fast_track": false,
     "garden_land_lost": false,
-    "site_area": 0.051800000000000006,
+    "site_area": 0.05,
     "total_gia_existing": 263.49,
     "rain_water_harvesting": false,
     "grey_water_reuse": false,
@@ -175,8 +187,8 @@
     "existing_proposed_floorspace_details": [
       {
         "gia_existing": 263.49,
-        "use_class": "C3",
         "gia_gained": 281.9,
+        "use_class": "C3",
         "actual_commencement_date": "25/05/2025",
         "gia_lost": 263.49
       }
@@ -221,8 +233,8 @@
           "change_type": "Gain",
           "unit_type": "Flat Apartment Maisonette",
           "unit_development_type": "Conversion",
-          "provider": "Private",
           "no_habitable_rooms": 4,
+          "provider": "Private",
           "phase_detail": null,
           "unit_no": null,
           "actual_commencement_date": "25/05/2025",
@@ -236,8 +248,8 @@
           "change_type": "Gain",
           "unit_type": "Flat Apartment Maisonette",
           "unit_development_type": "Conversion",
-          "provider": "Private",
           "no_habitable_rooms": 3,
+          "provider": "Private",
           "phase_detail": null,
           "unit_no": null,
           "actual_commencement_date": "25/05/2025",
@@ -251,8 +263,8 @@
           "change_type": "Gain",
           "unit_type": "Flat Apartment Maisonette",
           "unit_development_type": "Conversion",
-          "provider": "Private",
           "no_habitable_rooms": 2,
+          "provider": "Private",
           "phase_detail": null,
           "unit_no": null,
           "actual_commencement_date": "25/05/2025",
@@ -290,7 +302,7 @@
       "total_no_proposed_residential_affordable_units": 0,
       "total_no_existing_residential_units_shared_equity": 0,
       "total_no_proposed_residential_units_london_affordable_rent": 0,
-      "habitable_rooms_density": 173.74517374517373,
+      "habitable_rooms_density": 173.7451737451737,
       "total_no_proposed_residential_units_discount_market_rent_charged_at_london_rents": 0,
       "total_no_existing_residential_units_london_affordable_rent": 0,
       "total_no_proposed_residential_units_shared_equity": 0,
@@ -324,7 +336,9 @@
     "circular_economy_statement": false,
     "commencement_notice_received": false,
     "other_residential_accommodation_details": {
-      "site_area": 0.051800000000000006
+      "site_area": 0.05,
+      "no_council_tax_rateable_units_gained": 3,
+      "no_council_tax_rateable_units_lost": 1
     },
     "3d_model": false,
     "borough_cil_liability_notice_issued": false,
