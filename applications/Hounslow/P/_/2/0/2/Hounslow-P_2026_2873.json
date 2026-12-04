@@ -6,7 +6,6 @@
   "polygon": {
     "geometries": [
       {
-        "type": "Polygon",
         "coordinates": [
           [
             [
@@ -126,7 +125,8 @@
               176892.42487367382
             ]
           ]
-        ]
+        ],
+        "type": "Polygon"
       }
     ],
     "type": "geometrycollection"
@@ -134,13 +134,17 @@
   "description": "Formation of vehicular access to the front of the house with alterations to the front wall and rear fencing.",
   "epc_number": null,
   "ward": "Osterley & Spring Grove",
-  "last_updated": "2026-10-12T11:40:22.608Z",
+  "last_updated": "2026-12-03T13:20:13.841Z",
   "street_name": "Thornbury Road",
   "decision_conditions": null,
   "actual_completion_date": null,
   "bo_system": "Northgate M3",
   "borough": "Hounslow",
-  "parking_details": null,
+  "parking_details": {
+    "no_existing_car": 0,
+    "net_car": 1,
+    "no_proposed_car": 1
+  },
   "lapsed_date": null,
   "actual_commencement_date": null,
   "cil_liability": false,
@@ -274,12 +278,18 @@
   "appeal_decision": null,
   "appeal_status": null,
   "secondary_street_name": null,
-  "application_type_full": null,
+  "application_type_full": "Householder planning permission",
   "lpa_app_no": "P/2026/2873",
   "centroid_northing": 176899,
   "date_building_work_started_under_previous_permission": null,
   "last_updated_by": "Northgate M3",
-  "application_details": {},
+  "application_details": {
+    "total_gia_gained": 0,
+    "no_additional_bathrooms": 0,
+    "no_additional_bedrooms": 0,
+    "intended_commencement_date": "02/2026",
+    "intended_completion_date": "04/2026"
+  },
   "locality": "Isleworth",
   "centroid": {
     "lat": 51.47937,
@@ -301,5 +311,7 @@
   "id": "Hounslow-P_2026_2873",
   "decision_agency": "Borough",
   "uprn": "100021575786",
-  "title_number": null
+  "title_number": [
+    "unregistered"
+  ]
 }

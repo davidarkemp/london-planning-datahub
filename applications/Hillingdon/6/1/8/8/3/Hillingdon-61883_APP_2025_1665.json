@@ -7,7 +7,7 @@
     "lon": -0.446675
   },
   "appeal_decision": null,
-  "bo_system": "CSV Data Import",
+  "bo_system": "Portal",
   "date_building_work_started_under_previous_permission": null,
   "lpa_app_no": "61883/APP/2025/1665",
   "decision_target_date": "21/10/2025",
@@ -19,7 +19,7 @@
   ],
   "postcode": "UB10 8BP",
   "decision_date": "17/10/2025",
-  "last_updated_by": "CSV Data Import",
+  "last_updated_by": "Portal",
   "centroid_easting": 507762,
   "secondary_street_name": "MIDDLESEX",
   "appeal_status": null,
@@ -31,19 +31,45 @@
     "no_existing_car": 3
   },
   "development_type": null,
-  "last_updated": "2025-11-04T22:59:13.782Z",
+  "last_updated": "2026-12-03T16:33:15.644Z",
   "last_date_consultation_comments": null,
   "uprn": null,
   "application_type_full": "Lawful development: Existing use",
   "decision_agency": "Borough",
   "subdivision_of_building": null,
-  "title_number": null,
+  "title_number": [],
   "site_name": "1A RECTORY WAY",
   "street_name": "ICKENHAM",
   "appeal_decision_date": null,
   "date_building_work_completed_under_previous_permission": null,
   "lapsed_date": "17/10/2028",
-  "wgs84_polygon": null,
+  "wgs84_polygon": {
+    "coordinates": [
+      [
+        [
+          -0.446653,
+          51.565824
+        ],
+        [
+          -0.446654,
+          51.565797
+        ],
+        [
+          -0.446697,
+          51.565797
+        ],
+        [
+          -0.446696,
+          51.565824
+        ],
+        [
+          -0.446653,
+          51.565824
+        ]
+      ]
+    ],
+    "type": "Polygon"
+  },
   "pp_id": "13783683",
   "decision": "Approved",
   "centroid_northing": 186358,
@@ -53,12 +79,14 @@
   "application_type": "All Other",
   "borough": "Hillingdon",
   "locality": null,
-  "polygon": null,
+  "polygon": {
+    "type": "geometrycollection"
+  },
   "valid_date": "16/06/2025",
   "application_details": {
     "total_gia_gained": 0,
     "no_additional_bathrooms": 0,
-    "existing_uprns": null,
+    "existing_uprns": [],
     "no_additional_bedrooms": 0,
     "residential_details": {
       "total_no_proposed_residential_units_shared_equity": 0,
@@ -78,7 +106,7 @@
       "total_no_existing_residential_units_social_rent": 0,
       "total_no_proposed_residential_units_self_build_and_custom_build": 0,
       "total_no_existing_residential_units_discount_market_rent": 0,
-      "total_no_proposed_residential_units_market_for_sale": 0,
+      "total_no_proposed_residential_units_market_for_sale": 1,
       "total_no_existing_residential_affordable_units": 0,
       "total_no_existing_residential_units_affordable_rent": 0,
       "habitable_rooms_density": null,
@@ -98,15 +126,49 @@
       "residential_units": [
         {
           "actual_completion_date": "17/10/2025",
+          "description": null,
           "change_type": "Gain",
+          "unit_type": "House or Bungalow",
+          "unit_development_type": "Conversion",
+          "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
           "actual_commencement_date": "17/10/2025",
           "no_bedrooms": 1,
-          "unit_type": "House or Bungalow",
-          "unit_development_type": "Conversion"
+          "provision_for_older_persons": false,
+          "tenure": "Market for sale",
+          "gia": 54.2
         }
       ],
       "total_no_existing_residential_units_market_for_rent": 0,
-      "total_no_existing_residential_units_self_build_and_custom_build": 0
+      "total_no_existing_residential_units_self_build_and_custom_build": 0,
+      "total_gia_gained": 0
+    },
+    "3d_model": false,
+    "affordable_housing_fast_track": false,
+    "s106_agreement": false,
+    "viability_assessment": false,
+    "air_quality_assessment": false,
+    "borough_cil_liability_notice_issued": false,
+    "mayoral_cil_liability_notice_issued": false,
+    "transport_impact_assessment": false,
+    "rain_water_harvesting": false,
+    "commencement_notice_received": false,
+    "scheme_phasing": false,
+    "circular_economy_statement": false,
+    "grey_water_reuse": false,
+    "green_suds": false,
+    "non_residential_details": {
+      "total_non_resi_gross_internal_floor_area_to_be_gained": 0,
+      "total_non_resi_gross_internal_floor_area_to_be_lost": 0,
+      "total_gia_gained": 0
+    },
+    "garden_land_lost": false,
+    "infrastructure_details": {
+      "waste_provision": false,
+      "mobile_network_operators_consultation": false,
+      "fire_suppression_system_proposed": false,
+      "ghg_reduction_over_building_regulations": false
     }
   },
   "id": "Hillingdon-61883_APP_2025_1665",
