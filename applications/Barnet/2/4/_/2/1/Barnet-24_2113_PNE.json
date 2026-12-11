@@ -6,24 +6,28 @@
     "coordinates": [
       [
         [
-          -0.198368,
-          51.572076
+          -0.198318,
+          51.572071
         ],
         [
-          -0.198369,
-          51.572049
+          -0.198418,
+          51.572099
         ],
         [
-          -0.198413,
-          51.57205
+          -0.198463,
+          51.572055
         ],
         [
-          -0.198412,
-          51.572077
+          -0.198377,
+          51.572027
         ],
         [
-          -0.198368,
-          51.572076
+          -0.198349,
+          51.572017
+        ],
+        [
+          -0.198318,
+          51.572071
         ]
       ]
     ]
@@ -31,7 +35,42 @@
   "appeal_start_date": null,
   "centroid_northing": "187448",
   "decision": "Approved",
-  "polygon": null,
+  "polygon": {
+    "geometries": [
+      {
+        "coordinates": [
+          [
+            [
+              524958,
+              187449
+            ],
+            [
+              524951,
+              187452
+            ],
+            [
+              524948,
+              187447
+            ],
+            [
+              524954,
+              187444
+            ],
+            [
+              524956,
+              187443
+            ],
+            [
+              524958,
+              187449
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    ],
+    "type": "geometrycollection"
+  },
   "borough": "London Borough of Barnet",
   "bo_system": "Idox Uniform",
   "pp_id": "PP-13095820",
@@ -75,7 +114,7 @@
   "date_building_work_started_under_previous_permission": null,
   "site_name": "",
   "subdivision_of_building": null,
-  "last_updated": "2025-03-19T22:05:59.322+00:00",
+  "last_updated": "2026-12-09T21:01:09.811Z",
   "decision_target_date": "25/07/2024",
   "valid_date": "30/05/2024",
   "reference_no_of_permission_being_relied_on": null,
@@ -104,14 +143,14 @@
     "existing_proposed_floorspace_details": [
       {
         "gia_existing": 113,
-        "use_class": "E(g)(i)",
         "gia_gained": 0,
+        "use_class": "E(g)(i)",
         "gia_lost": 38
       },
       {
         "gia_existing": 0,
-        "use_class": "C3",
         "gia_gained": 38,
+        "use_class": "C3",
         "gia_lost": 0
       }
     ],
@@ -145,12 +184,11 @@
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-1",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 38,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 38
         }
       ],
       "total_no_proposed_residential_units_london_living_rent": 0,

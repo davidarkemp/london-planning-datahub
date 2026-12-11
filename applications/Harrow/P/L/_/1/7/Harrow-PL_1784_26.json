@@ -3,7 +3,7 @@
   "ward": "West Harrow",
   "epc_number": null,
   "description": "Conversion of existing 6-bed 6-person HMO into 7-bed 8-person HMO with associated bin and cycle storage",
-  "centroid_easting": null,
+  "centroid_easting": 514565,
   "decision_date": "10/09/2026",
   "street_name": "TREVE AVENUE",
   "locality": null,
@@ -13,9 +13,9 @@
   "lpa_name": "Harrow",
   "decision_target_date": "25/08/2026",
   "lpa_app_no": "PL/1784/26",
-  "title_number": null,
+  "title_number": [],
   "decision": "Approved",
-  "last_updated": "2026-09-30T08:27:03.373Z",
+  "last_updated": "2026-12-09T10:57:12.524Z",
   "appeal_start_date": null,
   "actual_commencement_date": null,
   "bo_system": "Portal",
@@ -24,13 +24,13 @@
   "last_date_consultation_comments": "22/07/2026",
   "appeal_decision_date": null,
   "actual_completion_date": null,
-  "centroid_northing": null,
+  "centroid_northing": 187650,
   "wgs84_polygon": {
     "type": "Polygon",
     "coordinates": [
       [
         [
-          -0.348344,
+          -0.348345,
           51.576424
         ],
         [
@@ -46,7 +46,7 @@
           51.576356
         ],
         [
-          -0.348344,
+          -0.348345,
           51.576424
         ]
       ]
@@ -55,10 +55,10 @@
   "date_building_work_completed_under_previous_permission": null,
   "lapsed_date": "10/09/2029",
   "decision_conditions": [
-    "&lt;p style=&quot;padding:0cm 5.4pt 0cm 5.4pt&quot;&gt;The development hereby permitted shall be begun before the expiration of three years from the date of this permission.&lt;/p&gt;",
-    "&lt;p style=&quot;padding: 0cm 5.4pt;&quot;&gt;Notwithstanding the existing on site refuse storage arrangement, within 6 months of this decision, full details of the approved refuse and cycle storage units and evidence of their approved location shall be submitted to, and agreed in writing by the local planning authority.&amp;nbsp; &amp;nbsp;&lt;/p&gt;",
-    "&lt;p style=&quot;padding: 0cm 5.4pt;&quot;&gt;The development hereby permitted shall be carried out in accordance with the following approved plans and documents: P-01 Rev A; P-02 Rev B; Location Plan; P-03 Rev A; Planning, Design &amp;amp; Access Statement (dated 23/06/2026); Reasonable Exception Statement.&lt;/p&gt;",
-    "&lt;p style=&quot;padding: 0cm 5.4pt;&quot;&gt;The Large House of Multiple Occupation (HMO) hereby permitted shall not be occupied by more than eight persons at any given time, unless otherwise agreed and approved in writing by the Local Planning Authority.&lt;/p&gt;"
+    "The development hereby permitted shall be begun before the expiration of three years from the date of this permission.",
+    "Notwithstanding the existing on site refuse storage arrangement, within 6 months of this decision, full details of the approved refuse and cycle storage units and evidence of their approved location shall be submitted to, and agreed in writing by the local planning authority.",
+    "The development hereby permitted shall be carried out in accordance with the following approved plans and documents: P-01 Rev A; P-02 Rev B; Location Plan; P-03 Rev A; Planning, Design & Access Statement (dated 23/06/2026); Reasonable Exception Statement.",
+    "The Large House of Multiple Occupation (HMO) hereby permitted shall not be occupied by more than eight persons at any given time, unless otherwise agreed and approved in writing by the Local Planning Authority."
   ],
   "id": "Harrow-PL_1784_26",
   "application_type": "All Other",
@@ -78,10 +78,11 @@
   "application_details": {
     "non_residential_details": {
       "total_gia_gained": 0,
-      "total_non_resi_gross_internal_floor_area_to_be_gained": 0,
+      "total_non_resi_gross_internal_floor_area_to_be_gained": 204.95,
       "total_gia_lost": 0,
       "total_gia_existing": 204.95,
-      "total_non_resi_gross_internal_floor_area_to_be_lost": 0
+      "total_non_resi_gross_internal_floor_area_to_be_lost": 0,
+      "site_area": 0.046882
     },
     "garden_land_lost": false,
     "ownership_status": "Private",
@@ -95,19 +96,25 @@
       "mobile_network_operators_consultation": false,
       "no_new_gas_connections_required": 0,
       "percentage_demolition_construction_material_recycling": 0,
-      "waste_provision": true,
+      "waste_provision": false,
       "no_new_water_connections_required": 0,
-      "fire_suppression_system_proposed": true,
+      "fire_suppression_system_proposed": false,
       "green_roof_area": 0,
       "no_resi_units_to_have_full_fibre": 1
     },
     "total_gia_lost": 0,
-    "scheme_phasing": true,
+    "scheme_phasing": false,
     "existing_proposed_floorspace_details": [
       {
         "gia_existing": 204.95,
-        "use_class": "C4",
         "gia_gained": 0,
+        "use_class": "C4",
+        "gia_lost": 204.95
+      },
+      {
+        "gia_existing": 0,
+        "gia_gained": 204.95,
+        "use_class": "SG",
         "gia_lost": 0
       }
     ],
@@ -119,23 +126,33 @@
       "total_no_existing_residential_units_intermediate": 0,
       "residential_units": [
         {
-          "no_habitable_rooms": 2,
+          "description": null,
           "change_type": "Loss",
           "sheltered_accommodation": false,
-          "no_bedrooms": 6,
           "unit_type": "HMO",
+          "unit_development_type": "Change of Use",
+          "no_habitable_rooms": 2,
+          "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
+          "no_bedrooms": 6,
           "provision_for_older_persons": false,
-          "gia": 204.95,
-          "tenure": "Market for rent"
+          "tenure": "Market for rent",
+          "gia": 204.95
         },
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
+          "description": null,
           "change_type": "Gain",
           "no_bedrooms": 7,
           "unit_type": "HMO",
-          "gia": 204.95,
-          "tenure": "Market for rent"
+          "provision_for_older_persons": false,
+          "unit_development_type": "Change of Use",
+          "tenure": "Market for rent",
+          "gia": 204.95
         }
       ],
       "total_no_existing_residential_units_self_build_and_custom_build": 0,
@@ -158,19 +175,20 @@
       "total_no_proposed_residential_units_london_shared_ownership": 0,
       "total_no_proposed_residential_units_discount_market_rent": 0,
       "total_no_proposed_bedrooms": 7,
-      "dwelling_density": 0,
+      "dwelling_density": 21.33014803122734,
       "total_no_existing_residential_affordable_units": 0,
       "total_gia_gained": 204.95,
       "total_no_existing_residential_units_affordable_rent": 0,
       "total_no_proposed_residential_units_discount_market_rent_charged_at_london_rents": 0,
       "total_no_existing_residential_units": 1,
       "total_no_proposed_residential_affordable_units": 0,
-      "habitable_rooms_density": null,
+      "habitable_rooms_density": 42.66029606245468,
       "total_no_proposed_residential_units_market_for_sale": 0,
       "total_no_existing_residential_units_discount_market_sale": 0,
       "total_no_proposed_residential_units_discount_market_sale": 0,
       "affordable_percentage": 0,
-      "total_no_proposed_residential_units_starter_homes": 0
+      "total_no_proposed_residential_units_starter_homes": 0,
+      "site_area": 0.046882
     },
     "grey_water_reuse": false,
     "total_gia_existing": 204.95,
@@ -178,8 +196,8 @@
     "phasing_details": [
       {
         "phase_detail": "Conversion and completion",
-        "intended_completion_date": "11/2026",
-        "intended_commencement_date": "09/2026"
+        "intended_commencement_date": "09/2026",
+        "intended_completion_date": "11/2026"
       }
     ],
     "affordable_housing_fast_track": false,
@@ -188,15 +206,34 @@
     "rain_water_harvesting": false,
     "internal_resi_water_usage": 0,
     "surface_water_discharge_percentage_reduction": 0,
-    "green_suds": false
+    "green_suds": false,
+    "s106_agreement": false,
+    "viability_assessment": false,
+    "air_quality_assessment": false,
+    "existing_uprns": [],
+    "mayoral_cil_liability_notice_issued": false,
+    "circular_economy_statement": false,
+    "commencement_notice_received": false,
+    "other_residential_accommodation_details": {
+      "site_area": 0.046882,
+      "other_resi_accommodation_unit_details": [
+        {
+          "no_rooms_proposed": 7,
+          "unit_type": "Hostel Room"
+        }
+      ]
+    },
+    "3d_model": false,
+    "borough_cil_liability_notice_issued": false,
+    "transport_impact_assessment": false
   },
   "site_name": null,
   "decision_process": "Delegated",
   "postcode": "HA1 4AJ",
   "last_updated_by": "Portal",
   "centroid": {
-    "lat": 49.766807,
-    "lon": -7.55716
+    "lat": 51.576083,
+    "lon": -0.348148
   },
   "polygon": {
     "crs": {
@@ -210,24 +247,24 @@
         "coordinates": [
           [
             [
-              514550.514507071,
-              187687.610352586
+              514550.51,
+              187687.61
             ],
             [
-              514577.759195652,
-              187643.126313877
+              514577.76,
+              187643.13
             ],
             [
-              514570.613491641,
-              187637.940827202
+              514570.61,
+              187637.94
             ],
             [
-              514544.129356909,
-              187679.871697089
+              514544.13,
+              187679.87
             ],
             [
-              514550.514507071,
-              187687.610352586
+              514550.51,
+              187687.61
             ]
           ]
         ],
@@ -238,7 +275,7 @@
   },
   "appeal_decision": null,
   "borough": "Harrow",
-  "cil_liability": null,
+  "cil_liability": false,
   "subdivision_of_building": null,
   "development_type": "Minor all other minor developments",
   "reference_no_of_permission_being_relied_on": null
