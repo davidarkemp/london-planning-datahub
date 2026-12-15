@@ -1,6 +1,6 @@
 {
   "bo_system": "Portal",
-  "last_updated": "2026-03-19T15:57:14.947Z",
+  "last_updated": "2026-12-14T13:39:03.723Z",
   "lpa_name": "Redbridge",
   "decision_agency": null,
   "locality": null,
@@ -41,6 +41,7 @@
         {
           "area": 50,
           "access": "Restricted",
+          "actual_completion_date": "17/11/2026",
           "land_swap": false,
           "open_space_designation": "Not Designated",
           "description": "Private hard paved amenity space within the ownership of the existing house at 2 Stokes Cottages, and located to the side of the property (currently part-occupied by garage and shed), is to be built on with erection of the proposed dwelling house.",
@@ -60,6 +61,7 @@
     "existing_proposed_floorspace_details": [
       {
         "gia_existing": 64,
+        "actual_completion_date": "17/11/2026",
         "use_class": "C3",
         "gia_gained": 110,
         "gia_lost": 0
@@ -123,7 +125,7 @@
       "total_no_proposed_bedrooms": 4,
       "total_no_proposed_residential_units_london_living_rent": 0,
       "total_no_proposed_residential_units": 1,
-      "total_no_existing_residential_units": 0,
+      "total_no_existing_residential_units": 1,
       "total_no_proposed_residential_units_affordable_rent": 0,
       "total_no_proposed_residential_affordable_units": 0,
       "total_no_proposed_residential_units_discount_market_sale": 0,
@@ -157,20 +159,30 @@
       "affordable_percentage": 0,
       "residential_units": [
         {
-          "actual_completion_date": "03/09/2025",
+          "actual_completion_date": "17/11/2026",
           "description": null,
           "change_type": "Gain",
           "garden_land": true,
           "unit_type": "Terraced Home",
           "unit_development_type": "New Build",
-          "provider": "Private",
           "no_habitable_rooms": 7,
+          "provider": "Private",
           "phase_detail": null,
           "unit_no": null,
+          "actual_commencement_date": "17/04/2025",
           "no_bedrooms": 4,
           "provision_for_older_persons": false,
-          "gia": 110,
-          "tenure": "Market for sale"
+          "tenure": "Market for sale",
+          "gia": 110
+        },
+        {
+          "phase_detail": null,
+          "unit_no": null,
+          "description": null,
+          "change_type": "Loss",
+          "unit_type": "House or Bungalow",
+          "provision_for_older_persons": false,
+          "gia": null
         }
       ],
       "total_no_existing_residential_units_market_for_rent": 0,
@@ -322,7 +334,7 @@
         "type": "Polygon"
       }
     ],
-    "type": "GeometryCollection"
+    "type": "geometrycollection"
   },
   "parking_details": {
     "no_existing_car": 1,
