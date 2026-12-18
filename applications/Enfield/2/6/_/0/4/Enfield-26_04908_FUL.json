@@ -13,7 +13,7 @@
   "decision": null,
   "appeal_decision": null,
   "url_planning_app": "<enter PA URL here>",
-  "last_updated": "2026-12-14T21:17:12.741Z",
+  "last_updated": "2026-12-17T21:10:04.802Z",
   "centroid_northing": 194514,
   "date_building_work_started_under_previous_permission": null,
   "centroid": {
@@ -66,36 +66,36 @@
     "projected_cost_of_works": "Up to £2m",
     "constraints_details": [
       {
-        "constraints_layer_description": "LHA Maximum Height Level: All buildings, structures, and works exceeding 150 metres in height (492.1 feet).",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "LHA Maximum Height Level: All buildings, structures, and works exceeding 150 metres in height (492.1 feet)."
       },
       {
-        "constraints_layer_description": "LGA Maximum Height Level: >300",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "LGA Maximum Height Level: >300"
       },
       {
-        "constraints_layer_description": "LLA Maximum height level: All buildings, structures, and works exceeding 300 metres in height (984.2 feet)",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "LLA Maximum height level: All buildings, structures, and works exceeding 300 metres in height (984.2 feet)"
       },
       {
-        "constraints_layer_description": "DCAREA Area: SOUTH\rCode: DCAREA_S",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "DCAREA Area: SOUTH\rCode: DCAREA_S"
       },
       {
-        "constraints_layer_description": "GAP35Z Description: Gas pipeline buffer - 35m",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "GAP35Z Description: Gas pipeline buffer - 35m"
       },
       {
-        "constraints_layer_description": "WARDS Name: Jubilee",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "WARDS Name: Jubilee"
       },
       {
-        "constraints_layer_description": "CILRES CIL ZONE: Lower Rate Eastern Zone - RATE: £40 per square metre",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "CILRES CIL ZONE: Lower Rate Eastern Zone - RATE: £40 per square metre"
       },
       {
-        "constraints_layer_description": "EFCAZI Chargeable Zone Value: 6176",
-        "result": null
+        "result": null,
+        "constraints_layer_description": "EFCAZI Chargeable Zone Value: 6176"
       }
     ],
     "garden_land_lost": false,
@@ -148,37 +148,37 @@
       "residential_units": [
         {
           "m43_2b_compliant": false,
-          "description": null,
-          "no_habitable_rooms": 1,
-          "phase_detail": null,
           "m43_2a_compliant": false,
+          "description": null,
           "m42_compliant": false,
+          "change_type": "Gain",
+          "garden_land": false,
+          "sheltered_accommodation": false,
           "unit_type": "HMO",
+          "no_habitable_rooms": 1,
+          "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
           "no_bedrooms": 7,
           "provision_for_older_persons": false,
           "tenure": "Market for rent",
-          "change_type": "Gain",
-          "garden_land": false,
-          "provider": "Private",
-          "sheltered_accommodation": false,
-          "unit_no": null,
           "gia": 156.99
         },
         {
           "m43_2b_compliant": false,
-          "description": null,
-          "no_habitable_rooms": 2,
-          "phase_detail": null,
           "m43_2a_compliant": false,
+          "description": null,
           "m42_compliant": false,
-          "unit_type": "Terraced Home",
-          "no_bedrooms": 3,
-          "provision_for_older_persons": false,
-          "tenure": "Market for rent",
           "change_type": "Loss",
           "garden_land": false,
           "sheltered_accommodation": false,
+          "unit_type": "Terraced Home",
+          "no_habitable_rooms": 2,
+          "phase_detail": null,
           "unit_no": null,
+          "no_bedrooms": 3,
+          "provision_for_older_persons": false,
+          "tenure": "Market for rent",
           "gia": 108.08
         }
       ],
@@ -195,8 +195,8 @@
     "total_gia_existing": 108.08,
     "phasing_details": [
       {
-        "intended_commencement_date": "04/2027",
         "phase_detail": "Entire development",
+        "intended_commencement_date": "04/2027",
         "intended_completion_date": "07/2027"
       }
     ],
@@ -214,16 +214,16 @@
     "total_gia_lost": 108.08,
     "existing_proposed_floorspace_details": [
       {
-        "gia_lost": 108.08,
-        "gia_gained": 10,
         "gia_existing": 108.08,
-        "use_class": "C3"
+        "gia_gained": 10,
+        "use_class": "C3",
+        "gia_lost": 108.08
       },
       {
-        "gia_lost": 0,
-        "gia_gained": 156.99,
         "gia_existing": 0,
-        "use_class": "SG"
+        "gia_gained": 156.99,
+        "use_class": "SG",
+        "gia_lost": 0
       }
     ],
     "infrastructure_details": {
@@ -253,7 +253,8 @@
     },
     "existing_uprns": [
       "000207090569"
-    ]
+    ],
+    "s106_agreement": true
   },
   "reference_no_of_permission_being_relied_on": null,
   "development_type": "Other change of use",

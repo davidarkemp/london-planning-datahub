@@ -6,26 +6,26 @@
   "appeal_decision": null,
   "lapsed_date": "18/06/2029",
   "appeal_decision_date": null,
-  "last_updated_by": "Idox Uniform",
+  "last_updated_by": "Portal",
   "reference_no_of_permission_being_relied_on": null,
   "epc_number": null,
-  "last_updated": "2026-07-02T04:04:49.933Z",
+  "last_updated": "2026-12-17T11:03:38.018Z",
   "url_planning_app": null,
   "street_name": "The Green",
   "parking_details": null,
   "ward": "SOUGRE",
-  "bo_system": "Idox Uniform",
+  "bo_system": "Portal",
   "site_name": "",
   "site_number": "78",
   "application_details": {
-    "site_area": 0.010473,
+    "site_area": 0.01,
     "total_gia_existing": 157.76,
     "ownership_status": "Private",
     "phasing_details": [
       {
         "phase_detail": "Entire development",
-        "intended_completion_date": "07/2026",
-        "intended_commencement_date": "02/2026"
+        "intended_commencement_date": "02/2026",
+        "intended_completion_date": "07/2026"
       }
     ],
     "garden_land_lost": false,
@@ -34,7 +34,7 @@
       {
         "gia_existing": 92.66,
         "gia_gained": 0,
-        "use_class": "EB",
+        "use_class": "E(b)",
         "gia_lost": 15.68
       },
       {
@@ -76,12 +76,12 @@
       "total_no_existing_residential_affordable_units": 0,
       "total_no_proposed_residential_units_london_affordable_rent": 0,
       "affordable_percentage": 0,
-      "dwelling_density": 0,
+      "dwelling_density": 100,
       "total_no_existing_residential_units_intermediate": 0,
       "total_no_proposed_residential_units_intermediate": 0,
       "total_no_proposed_residential_units_discount_market_rent": 0,
       "total_no_existing_residential_units_london_living_rent": 0,
-      "habitable_rooms_density": null,
+      "habitable_rooms_density": 100,
       "total_no_existing_residential_units": 0,
       "total_no_existing_residential_units_affordable_rent": 0,
       "total_no_proposed_residential_units_discount_market_sale": 0,
@@ -93,8 +93,8 @@
       "total_no_proposed_residential_units_social_rent": 0,
       "total_no_proposed_residential_affordable_units": 0,
       "total_no_existing_residential_units_discount_market_rent_charged_at_london_rents": 0,
-      "total_no_proposed_residential_units_market_for_sale": 0,
-      "total_no_proposed_residential_units_market_for_rent": 1,
+      "total_no_proposed_residential_units_market_for_sale": 1,
+      "total_no_proposed_residential_units_market_for_rent": 0,
       "total_gia_gained": 65.12,
       "total_no_existing_residential_units_london_affordable_rent": 0,
       "total_no_existing_residential_units_self_build_and_custom_build": 0,
@@ -107,15 +107,20 @@
       "total_no_proposed_residential_units_affordable_rent": 0,
       "residential_units": [
         {
-          "provider": "Private",
           "no_habitable_rooms": 1,
+          "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
+          "description": null,
           "change_type": "Gain",
-          "unit_type": "Flat Apartment Maisonette",
           "no_bedrooms": 2,
-          "tenure": "Market for rent",
+          "unit_type": "Flat Apartment Maisonette",
+          "provision_for_older_persons": false,
+          "tenure": "Market for sale",
           "gia": 65.12
         }
-      ]
+      ],
+      "site_area": 0.01
     },
     "non_residential_details": {
       "total_gia_existing": 157.76,
@@ -131,7 +136,7 @@
     "occupation_status": "Occupied"
   },
   "uprn": "000012027530",
-  "locality": null,
+  "locality": "Southall",
   "date_building_work_started_under_previous_permission": null,
   "postcode": "UB2 4BG",
   "valid_date": "01/04/2026",
@@ -141,11 +146,42 @@
     "lat": 51.503146,
     "lon": -0.380972
   },
-  "centroid_easting": "512470",
+  "centroid_easting": 512470,
   "application_type_full": "Full planning permission",
   "pp_id": "PP-14618891",
   "lpa_app_no": "260499FUL",
-  "polygon": null,
+  "polygon": {
+    "geometries": [
+      {
+        "coordinates": [
+          [
+            [
+              512474.79,
+              179481.22
+            ],
+            [
+              512477.18,
+              179484.9
+            ],
+            [
+              512457.69,
+              179497.92
+            ],
+            [
+              512455.31,
+              179494.54
+            ],
+            [
+              512474.79,
+              179481.22
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    ],
+    "type": "geometrycollection"
+  },
   "id": "Ealing-260499FUL",
   "appeal_status": null,
   "appeal_start_date": null,
@@ -154,16 +190,13 @@
   "decision_conditions": [
     "Standard Cond - Expiration Three Years",
     "Standard Cond - Materials",
-    "",
-    "",
-    "",
     "approved plans"
   ],
   "secondary_street_name": null,
   "title_number": [],
   "last_date_consultation_comments": "02/03/2026",
   "decision_process": null,
-  "centroid_northing": "179488",
+  "centroid_northing": 179488,
   "borough": "London Borough of Ealing",
   "decision": "Approved",
   "application_type": "All Other",
@@ -171,24 +204,24 @@
     "coordinates": [
       [
         [
-          -0.38095,
-          51.503159
+          -0.380905,
+          51.503084
         ],
         [
-          -0.380951,
-          51.503132
+          -0.38087,
+          51.503117
         ],
         [
-          -0.380994,
-          51.503133
+          -0.381146,
+          51.503238
         ],
         [
-          -0.380993,
-          51.50316
+          -0.381182,
+          51.503208
         ],
         [
-          -0.38095,
-          51.503159
+          -0.380905,
+          51.503084
         ]
       ]
     ],
