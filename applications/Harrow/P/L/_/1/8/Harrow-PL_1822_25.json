@@ -21,8 +21,8 @@
     "existing_proposed_floorspace_details": [
       {
         "gia_existing": 92,
-        "use_class": "C3",
         "gia_gained": 0,
+        "use_class": "C3",
         "gia_lost": 92
       }
     ],
@@ -63,12 +63,12 @@
       "total_no_existing_residential_units_discount_market_rent": 0,
       "total_no_proposed_residential_units_market_for_sale": 0,
       "total_no_existing_residential_affordable_units": 0,
-      "habitable_rooms_density": null,
+      "habitable_rooms_density": 0,
       "total_no_existing_residential_units_affordable_rent": 0,
       "total_no_existing_residential_units_london_shared_ownership": 0,
       "total_no_proposed_residential_units_social_rent": 0,
       "total_no_existing_residential_units_london_affordable_rent": 0,
-      "dwelling_density": 0,
+      "dwelling_density": 50,
       "total_no_proposed_residential_units_starter_homes": 0,
       "total_no_proposed_residential_units_london_affordable_rent": 0,
       "total_no_existing_residential_units_discount_market_sale": 0,
@@ -81,26 +81,37 @@
       "residential_units": [
         {
           "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
+          "description": null,
           "change_type": "Loss",
           "unit_type": "House or Bungalow",
           "provision_for_older_persons": false,
-          "unit_development_type": "Change of Use"
+          "unit_development_type": "Change of Use",
+          "gia": null
         },
         {
           "provider": "Private",
+          "phase_detail": null,
+          "unit_no": null,
+          "description": null,
           "change_type": "Gain",
           "no_bedrooms": 3,
           "unit_type": "HMO",
           "provision_for_older_persons": false,
-          "gia": 92,
-          "unit_development_type": "Change of Use"
+          "unit_development_type": "Change of Use",
+          "gia": 92
         }
       ],
       "total_no_existing_residential_units_market_for_rent": 0,
-      "total_no_existing_residential_units_self_build_and_custom_build": 0
+      "total_no_existing_residential_units_self_build_and_custom_build": 0,
+      "site_area": 0.02
     },
     "no_additional_bathrooms": 2,
-    "no_additional_bedrooms": 0
+    "no_additional_bedrooms": 0,
+    "percentage_m42_units_approved": 0,
+    "percentage_m43_units_approved": 0,
+    "site_area": 0.002
   },
   "decision_date": "04/09/2025",
   "url_planning_app": "https://planningsearch.harrow.gov.uk//planning/index.html?fa=getApplication&id=230720",
@@ -114,17 +125,17 @@
   "pp_id": "14165162",
   "subdivision_of_building": null,
   "status": "Approved",
-  "description": "Certificate of Lawful Development Proposed: Change of use from single dwellinghouse (Use Class: C3) to 4 person HMO (Use Class: C4)\r\n",
+  "description": "Certificate of Lawful Development Proposed: Change of use from single dwellinghouse (Use Class: C3) to 4 person HMO (Use Class: C4)",
   "decision_conditions": [
     "&lt;p&gt;&lt;span style=&quot;line-height: 115%;&quot;&gt;The\r\nproposal is therefore a lawful development.&lt;/span&gt;&lt;/p&gt;",
     "&lt;p&gt;&lt;span style=&quot;line-height: 115%;&quot;&gt;The\r\nproposed use of the dwellinghouse as a House of Multiple Occupancy for up to 4\r\npersons (Use Class C4) is within the tolerances of Class L of Part 3 of\r\nSchedule 2 of The Town and Country Planning (General Permitted Development)\r\n(England) Order 2015 (as amended).&lt;/span&gt;&lt;/p&gt;"
   ],
   "site_number": "173",
-  "last_updated": "2026-10-06T07:47:33.436Z",
+  "last_updated": "2026-12-21T14:25:18.669Z",
   "last_date_consultation_comments": "06/08/2025",
   "valid_date": "10/07/2025",
   "actual_commencement_date": null,
-  "centroid_northing": null,
+  "centroid_northing": 186871,
   "appeal_decision": null,
   "decision_agency": "Borough",
   "lpa_app_no": "PL/1822/25",
@@ -138,24 +149,24 @@
         "coordinates": [
           [
             [
-              512445.696385366,
-              186863.101951009
+              512445.7,
+              186863.1
             ],
             [
-              512413.261284719,
-              186885.034888976
+              512413.26,
+              186885.03
             ],
             [
-              512415.484678898,
-              186888.923430367
+              512415.48,
+              186888.92
             ],
             [
-              512448.578174203,
-              186867.676993619
+              512448.58,
+              186867.68
             ],
             [
-              512445.696385366,
-              186863.101951009
+              512445.7,
+              186863.1
             ]
           ]
         ],
@@ -190,7 +201,7 @@
           51.56964
         ],
         [
-          -0.379396,
+          -0.379397,
           51.569675
         ],
         [
@@ -207,11 +218,11 @@
   "uprn": "100021276323",
   "application_type": "All Other",
   "centroid": {
-    "lat": 49.766807,
-    "lon": -7.55716
+    "lat": 51.56951,
+    "lon": -0.379092
   },
   "lapsed_date": "04/09/2028",
   "application_type_full": "Lawful development: Proposed use",
-  "centroid_easting": null,
+  "centroid_easting": 512437,
   "actual_completion_date": null
 }
