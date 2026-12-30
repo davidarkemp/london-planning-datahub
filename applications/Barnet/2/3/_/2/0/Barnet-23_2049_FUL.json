@@ -4,29 +4,156 @@
     "coordinates": [
       [
         [
-          -0.16377,
-          51.588742
+          -0.163459,
+          51.58876
         ],
         [
-          -0.163771,
-          51.588715
+          -0.163474,
+          51.58876
         ],
         [
-          -0.163815,
-          51.588716
+          -0.163546,
+          51.588761
         ],
         [
-          -0.163814,
-          51.588743
+          -0.163632,
+          51.588763
         ],
         [
-          -0.16377,
-          51.588742
+          -0.163632,
+          51.588763
+        ],
+        [
+          -0.163647,
+          51.588763
+        ],
+        [
+          -0.163705,
+          51.588755
+        ],
+        [
+          -0.163705,
+          51.588755
+        ],
+        [
+          -0.163734,
+          51.588755
+        ],
+        [
+          -0.163748,
+          51.588755
+        ],
+        [
+          -0.163878,
+          51.588758
+        ],
+        [
+          -0.163895,
+          51.588704
+        ],
+        [
+          -0.16375,
+          51.588711
+        ],
+        [
+          -0.163707,
+          51.58871
+        ],
+        [
+          -0.163576,
+          51.588717
+        ],
+        [
+          -0.163461,
+          51.588724
+        ],
+        [
+          -0.163459,
+          51.58876
         ]
       ]
     ]
   },
-  "polygon": null,
+  "polygon": {
+    "geometries": [
+      {
+        "coordinates": [
+          [
+            [
+              527327,
+              189365
+            ],
+            [
+              527326,
+              189365
+            ],
+            [
+              527321,
+              189365
+            ],
+            [
+              527315,
+              189365
+            ],
+            [
+              527315,
+              189365
+            ],
+            [
+              527314,
+              189365
+            ],
+            [
+              527310,
+              189364
+            ],
+            [
+              527310,
+              189364
+            ],
+            [
+              527308,
+              189364
+            ],
+            [
+              527307,
+              189364
+            ],
+            [
+              527298,
+              189364
+            ],
+            [
+              527297,
+              189358
+            ],
+            [
+              527307,
+              189359
+            ],
+            [
+              527310,
+              189359
+            ],
+            [
+              527319,
+              189360
+            ],
+            [
+              527327,
+              189361
+            ],
+            [
+              527327,
+              189365
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    ],
+    "type": "geometrycollection"
+  },
   "appeal_status": null,
   "last_updated_by": "Idox Uniform",
   "epc_number": null,
@@ -36,8 +163,8 @@
     "phasing_details": [
       {
         "phase_detail": "Entire Development",
-        "intended_completion_date": "10/2024",
-        "intended_commencement_date": "03/2024"
+        "intended_commencement_date": "03/2024",
+        "intended_completion_date": "10/2024"
       }
     ],
     "scheme_phasing": true,
@@ -45,14 +172,14 @@
     "existing_proposed_floorspace_details": [
       {
         "gia_existing": 101,
-        "use_class": "C3",
         "gia_gained": 106,
+        "use_class": "C3",
         "gia_lost": 0
       },
       {
         "gia_existing": 58,
-        "use_class": "E",
         "gia_gained": 5,
+        "use_class": "E",
         "gia_lost": 0
       }
     ],
@@ -86,44 +213,40 @@
       "residential_units": [
         {
           "no_habitable_rooms": 4,
-          "unit_no": "Loss-1",
           "change_type": "Loss",
           "sheltered_accommodation": false,
           "no_bedrooms": 3,
           "unit_type": "Flat Apartment Maisonette",
           "provision_for_older_persons": false,
-          "gia": 88,
-          "tenure": "Market for rent"
+          "tenure": "Market for rent",
+          "gia": 88
         },
         {
           "no_habitable_rooms": 3,
           "provider": "Private",
-          "unit_no": "Gain-1",
           "change_type": "Gain",
+          "unit_type": "Flat Apartment Maisonette",
           "no_bedrooms": 2,
-          "unit_type": "Flat Apartment Maisonette",
-          "gia": 70.02,
-          "tenure": "Market for rent"
+          "tenure": "Market for rent",
+          "gia": 70.02
         },
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-2",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 39,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 39
         },
         {
           "no_habitable_rooms": 2,
           "provider": "Private",
-          "unit_no": "Gain-3",
           "change_type": "Gain",
-          "no_bedrooms": 1,
           "unit_type": "Flat Apartment Maisonette",
-          "gia": 74,
-          "tenure": "Market for rent"
+          "no_bedrooms": 1,
+          "tenure": "Market for rent",
+          "gia": 74
         }
       ],
       "total_no_proposed_residential_units_intermediate": 0,
@@ -232,13 +355,13 @@
   "centroid_northing": "189361",
   "postcode": "N2 9PN",
   "decision_conditions": [
-    "Std Time Limit",
-    "#Insulation from noise",
-    "Air pollution mitigation",
-    "Materials to match",
-    "Roof not to be used as balcony",
-    "Noise of traffic for under 10 units",
-    "Air Quality: NRMM (Bespoke)",
+    "C101 - Std Time Limit",
+    "C245 - #Insulation from noise",
+    "C247 - Air pollution mitigation",
+    "C401 - Materials to match",
+    "C405 - Roof not to be used as balcony",
+    "C250 - Nse of traffic for undr 10 units",
+    "C246C- Air Quality: NRMM (Bespoke)",
     "Means of enclosure",
     "Approved Plans",
     "Water Consumption",
@@ -273,7 +396,7 @@
   "decision": "Approved",
   "application_type": "All Other",
   "status": "Approved",
-  "last_updated": "2025-03-19T21:00:32.708+00:00",
+  "last_updated": "2026-12-29T21:00:29.819Z",
   "date_building_work_started_under_previous_permission": null,
   "subdivision_of_building": null
 }
